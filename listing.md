@@ -14,7 +14,7 @@ Synonyms: Polish law, prawo, statutes, case law, orzecznictwo, KRS, CEIDG, legal
 
 Sample prompts:
 1. "Using Lawtern, quote art. 471 of the Polish Civil Code." Expected: the current wording of art. 471 k.c. with a link to the source.
-2. "Using Lawtern, check the company with NIP 5252344078 in KRS." Expected: company name, KRS number, address and management board from the register.
+2. "Using Lawtern, check the company with NIP 7740001454 (ORLEN S.A.) in KRS." Expected: company name, KRS number, address and management board from the register.
 3. "Using Lawtern, calculate statutory late payment interest on 10,000 PLN from 1 March 2026 to 1 December 2026." Expected: the interest amount with the rates used for each period.
 
 Links:
